@@ -33,7 +33,7 @@ $\color{#8a0202}{\textsf{
 When iwc/iwec/dni its better if you just don't sit}}$
 $\color{#8a0202}{\textsf{with me, but idm just more preferred}}$
 
-$\color{#8a0202}{\textsf{!!!!My style is super inconsistent!!!!}}$
+$\color{#8a0202}{\textsf{!!!! My style is super inconsistent !!!!}}$
 </details>
 
 </div>
