@@ -30,8 +30,10 @@ $\color{#8a0202}{\textsf{I also block freely if someone is just not}}$
 $\color{#8a0202}{\textsf{to my liking, please dont take it seriously}}$
 
 $\color{#8a0202}{\textsf{
-When iwc/iwec its better if you just don't sit}}$
+When iwc/iwec/dni its better if you just don't sit}}$
 $\color{#8a0202}{\textsf{with me, but idm just more preferred}}$
+
+$\color{#8a0202}{\textsf{!!!!My style is super inconsistent!!!!}}$
 </details>
 
 </div>
